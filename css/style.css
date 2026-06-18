@@ -1,0 +1,764 @@
+/* =========================================
+   CSS for The Wedding of Putra & Putri
+   Theme: Rustic Botanical (Sage Green & Cream)
+   Mobile-first design
+========================================= */
+
+:root {
+    --color-sage-dark: #6B7B61;
+    --color-sage-light: #F0F4EC;
+    --color-cream: #FCFBF7;
+    --color-white: #ffffff;
+    --color-gold: #B89C65;
+    --color-text: #4A4A4A;
+    --color-text-light: #7A7A7A;
+    
+    --font-heading: 'Great Vibes', cursive;
+    --font-body: 'Playfair Display', serif;
+    --font-sans: 'Lora', serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--color-text);
+    background-color: var(--color-cream);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Base Styles */
+h1, h2, h3, h4 {
+    font-weight: normal;
+    color: var(--color-sage-dark);
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.mt-4 { margin-top: 1rem; }
+.mt-8 { margin-top: 2rem; }
+.mt-12 { margin-top: 3rem; }
+.mb-4 { margin-bottom: 1rem; }
+.mb-6 { margin-bottom: 1.5rem; }
+.w-full { width: 100%; }
+
+.bg-sage-light { background-color: var(--color-sage-light); }
+.bg-sage-dark { background-color: var(--color-sage-dark); }
+.bg-white { background-color: var(--color-white); }
+.bg-cream { background-color: var(--color-cream); }
+.text-white { color: var(--color-white); }
+.text-white h1, .text-white h2, .text-white h3 { color: var(--color-white); }
+
+.section {
+    padding: 5rem 0;
+}
+
+.section-title {
+    margin-bottom: 3rem;
+}
+
+.section-title h2 {
+    font-family: var(--font-heading);
+    font-size: 3.5rem;
+    color: var(--color-gold);
+}
+
+.divider {
+    width: 60px;
+    height: 2px;
+    background-color: var(--color-gold);
+    margin: 1rem auto 0;
+}
+
+/* Buttons */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.8rem 2rem;
+    border-radius: 50px;
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-primary {
+    background-color: var(--color-sage-dark);
+    color: var(--color-white);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-gold);
+}
+
+.btn-outline-primary {
+    background-color: transparent;
+    color: var(--color-sage-dark);
+    border: 1px solid var(--color-sage-dark);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--color-sage-dark);
+    color: var(--color-white);
+}
+
+.btn-sm {
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+}
+
+/* 1. Cover Section */
+.cover-section {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    background-image: url('../assets/couple-putra.png');
+    background-size: cover;
+    background-position: center;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--color-white);
+    transition: transform 1s cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+.cover-section.slide-up {
+    transform: translateY(-100%);
+}
+
+.cover-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(107, 123, 97, 0.4), rgba(107, 123, 97, 0.8));
+    z-index: 1;
+}
+
+.cover-content {
+    position: relative;
+    z-index: 2;
+    padding: 2rem;
+    width: 100%;
+    max-width: 500px;
+}
+
+.cover-content .subtitle {
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+.cover-content .title {
+    font-family: var(--font-heading);
+    font-size: 4rem;
+    color: var(--color-cream);
+    margin-bottom: 0.5rem;
+    line-height: 1;
+}
+
+.cover-content .date {
+    font-size: 1rem;
+    letter-spacing: 4px;
+    margin-bottom: 3rem;
+}
+
+.guest-info {
+    margin-bottom: 2.5rem;
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(8px);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.guest-info p {
+    font-size: 0.9rem;
+    margin-bottom: 0.2rem;
+    font-family: var(--font-sans);
+}
+
+.guest-name {
+    font-family: var(--font-body);
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-top: 0.5rem;
+    color: var(--color-gold);
+}
+
+/* Animations for cover */
+.fade-up {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 1s forwards;
+}
+
+.delay-1 { animation-delay: 0.3s; }
+.delay-2 { animation-delay: 0.6s; }
+.delay-3 { animation-delay: 0.9s; }
+.delay-4 { animation-delay: 1.2s; }
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Audio Control */
+.audio-btn {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: var(--color-sage-dark);
+    color: white;
+    border: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    z-index: 999;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(107, 123, 97, 0.7); }
+    70% { box-shadow: 0 0 0 15px rgba(107, 123, 97, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(107, 123, 97, 0); }
+}
+
+/* Hero Section */
+.hero-section {
+    height: 100vh;
+    min-height: 600px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--color-white);
+}
+
+.hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('../assets/couple-putra.png');
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    z-index: -2;
+}
+
+.hero-bg::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(107, 123, 97, 0.6);
+    z-index: -1;
+}
+
+.hero-content {
+    padding: 2rem;
+    z-index: 1;
+}
+
+.hero-content .subtitle {
+    font-size: 1rem;
+    letter-spacing: 3px;
+    margin-bottom: 1rem;
+    font-family: var(--font-sans);
+}
+
+.hero-content .title {
+    font-family: var(--font-heading);
+    font-size: 4.5rem;
+    margin-bottom: 1rem;
+    color: var(--color-cream);
+}
+
+.hero-content .date {
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+}
+
+/* Greeting Section */
+.leaf-ornament {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: var(--color-sage-dark);
+}
+
+.greeting-text {
+    font-size: 1.1rem;
+    font-style: italic;
+    max-width: 700px;
+    margin: 0 auto;
+    color: var(--color-sage-dark);
+}
+
+.greeting-source {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.opening-text {
+    max-width: 600px;
+    margin: 2rem auto 0;
+    font-family: var(--font-sans);
+}
+
+/* Profiles */
+.profiles-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    padding: 2rem 0;
+}
+
+.profile {
+    text-align: center;
+}
+
+.profile-img-wrap {
+    width: 220px;
+    height: 220px;
+    margin: 0 auto 1.5rem;
+    border-radius: 50%;
+    padding: 10px;
+    border: 2px dashed var(--color-gold);
+}
+
+.profile-img-individual {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.groom-img {
+    object-position: center top;
+}
+
+.bride-img {
+    object-position: center 20%;
+}
+
+.profile-name {
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    color: var(--color-gold);
+}
+
+.profile-parents {
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    line-height: 1.8;
+    color: #e0e0e0;
+}
+
+.ig-link {
+    display: inline-block;
+    margin-top: 1rem;
+    color: var(--color-cream);
+    text-decoration: none;
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    border-bottom: 1px solid var(--color-cream);
+}
+
+.ampersand {
+    font-family: var(--font-heading);
+    font-size: 4rem;
+    color: var(--color-gold);
+    text-align: center;
+}
+
+/* Events */
+.events-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.event-card {
+    background: var(--color-white);
+    padding: 3rem 2rem;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    border-top: 5px solid var(--color-sage-dark);
+}
+
+.event-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.event-title {
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.event-date {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: var(--color-text);
+}
+
+.event-time, .event-venue {
+    color: var(--color-text-light);
+    font-family: var(--font-sans);
+    margin-bottom: 0.5rem;
+}
+
+/* Countdown */
+.countdown-wrapper {
+    text-align: center;
+    background: var(--color-sage-dark);
+    color: var(--color-white);
+    padding: 3rem 2rem;
+    border-radius: 15px;
+}
+
+.countdown-title {
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: var(--color-gold);
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.time-box {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 1rem;
+    border-radius: 10px;
+    min-width: 70px;
+}
+
+.time-box span {
+    display: block;
+    font-size: 2rem;
+    font-weight: 600;
+    font-family: var(--font-body);
+}
+
+.time-box p {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-family: var(--font-sans);
+    margin-top: 0.5rem;
+}
+
+/* Map */
+.map-container {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.map-img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.location-details {
+    padding: 2rem;
+    background: var(--color-sage-light);
+}
+
+.location-details strong {
+    font-size: 1.2rem;
+    color: var(--color-sage-dark);
+}
+
+.location-details p {
+    font-family: var(--font-sans);
+    color: var(--color-text-light);
+    margin-top: 0.5rem;
+}
+
+/* Gallery */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.gallery-item {
+    border-radius: 10px;
+    overflow: hidden;
+    aspect-ratio: 1/1;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+/* Forms (RSVP & Wishes) */
+.rsvp-wishes-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+.custom-form {
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: var(--color-sage-dark);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: var(--font-sans);
+    font-size: 0.95rem;
+    background: #fafafa;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--color-sage-dark);
+}
+
+.wishes-list {
+    max-height: 400px;
+    overflow-y: auto;
+    text-align: left;
+    padding-right: 10px;
+}
+
+.wish-item {
+    background: var(--color-sage-light);
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    border-left: 4px solid var(--color-sage-dark);
+}
+
+.wish-item h4 {
+    font-family: var(--font-body);
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+}
+
+.wish-item p {
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    color: var(--color-text-light);
+}
+
+/* Gifts */
+.bank-cards-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.bank-card {
+    background: var(--color-white);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    border: 1px solid #eee;
+}
+
+.bank-name {
+    color: var(--color-sage-dark);
+    margin-bottom: 1rem;
+    font-family: var(--font-body);
+}
+
+.bank-account {
+    font-size: 1.5rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+}
+
+.bank-holder {
+    font-size: 0.9rem;
+    color: var(--color-text-light);
+    margin-bottom: 1.5rem;
+    font-family: var(--font-sans);
+}
+
+/* Footer */
+.footer-names {
+    font-family: var(--font-heading);
+    font-size: 3.5rem;
+    color: var(--color-gold);
+    margin: 1rem 0;
+}
+
+.footer-thanks {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    color: var(--color-sage-light);
+}
+
+.footer-brand {
+    font-size: 0.8rem;
+    color: #a0baa0;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding-top: 1rem;
+    font-family: var(--font-sans);
+}
+
+/* AOS Animations */
+[data-aos="fade-up"] {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+[data-aos].aos-animate {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Desktop Enhancements */
+@media (min-width: 768px) {
+    .profiles-wrapper,
+    .events-wrapper,
+    .bank-cards-wrapper,
+    .rsvp-wishes-wrapper {
+        flex-direction: row;
+        justify-content: center;
+        align-items: stretch;
+    }
+
+    .profile,
+    .event-card,
+    .bank-card,
+    .rsvp-box,
+    .wishes-box {
+        flex: 1;
+    }
+
+    .ampersand {
+        display: flex;
+        align-items: center;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .cover-section, .hero-section {
+        justify-content: flex-end;
+        padding-right: 10%;
+        text-align: right;
+    }
+    
+    .guest-info {
+        margin-right: 0;
+    }
+}
+
+/* Mobile Responsiveness for Landscape Backgrounds */
+@media (max-width: 768px) {
+    .cover-section {
+        background-image: url('../assets/portrait.png');
+        background-size: cover;
+        background-position: center top;
+        justify-content: center;
+        align-items: center;
+        padding-bottom: 0;
+        padding-right: 0;
+    }
+    .hero-bg {
+        background-image: url('../assets/portrait.png');
+        background-size: cover;
+        background-position: center top;
+    }
+    .hero-section {
+        justify-content: center;
+        align-items: center;
+        padding-bottom: 0;
+        padding-right: 0;
+    }
+    .cover-content {
+        padding: 1rem;
+    }
+}

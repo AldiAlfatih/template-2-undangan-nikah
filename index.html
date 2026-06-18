@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Wedding of Rahmat & Aspiani</title>
+    <meta name="description" content="Digital Wedding Invitation of Rahmat & Aspiani">
+
+    <!-- Google Fonts: Playfair Display & Great Vibes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- 1. Cover Pembuka -->
+    <div id="cover" class="cover-section">
+        <div class="cover-overlay"></div>
+        <div class="cover-content">
+            <p class="subtitle fade-up">The Wedding of</p>
+            <h1 class="title fade-up delay-1">Putra & Aspiani</h1>
+            <p class="date fade-up delay-2">08 . 08 . 2026</p>
+
+            <div class="guest-info fade-up delay-3">
+                <p>Kepada Yth.</p>
+                <p>Bapak/Ibu/Saudara/i</p>
+                <h2 id="guest-name" class="guest-name">Tamu Undangan</h2>
+            </div>
+
+            <button id="open-invitation" class="btn btn-primary fade-up delay-4">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="7 10 12 15 17 10"></polyline>
+                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                Buka Undangan
+            </button>
+        </div>
+    </div>
+
+    <!-- Main Content (Hidden until opened) -->
+    <main id="main-content" class="hidden">
+
+        <!-- Navbar / Audio Control -->
+        <button id="audio-control" class="audio-btn">
+            <svg id="icon-play" class="hidden" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+            </svg>
+            <svg id="icon-pause" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <rect x="6" y="4" width="4" height="16"></rect>
+                <rect x="14" y="4" width="4" height="16"></rect>
+            </svg>
+        </button>
+        <!-- Background Music -->
+        <audio id="bg-music" loop>
+            <source src="assets/YTDown_YouTube_Raffi-Ahmad-_-Nagita-Slavina-Kamulah-Tak_Media_5414ws6DWXI_009_128k.mp3" type="audio/mpeg">
+        </audio>
+
+        <!-- Hero / Intro -->
+        <section class="hero-section">
+            <div class="hero-bg"></div>
+            <div class="hero-content">
+                <p class="subtitle" data-aos="fade-up">The Wedding of</p>
+                <h1 class="title" data-aos="fade-up">Putra & Aspiani</h1>
+                <p class="date" data-aos="fade-up">Sabtu, 08 Agustus 2026</p>
+            </div>
+        </section>
+
+        <!-- 2. Salam Pembuka -->
+        <section class="section greeting-section bg-sage-light">
+            <div class="container text-center">
+                <div class="leaf-ornament" data-aos="fade-up">🌿</div>
+                <p class="greeting-text" data-aos="fade-up">
+                    "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu isteri-isteri dari jenismu
+                    sendiri, supaya kamu cenderung dan merasa tenteram kepadanya, dan dijadikan-Nya diantaramu rasa
+                    kasih dan sayang."
+                </p>
+                <p class="greeting-source" data-aos="fade-up">(QS. Ar-Rum: 21)</p>
+                
+                <p class="opening-text mt-8" data-aos="fade-up">
+                    Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan acara pernikahan putra-putri kami:
+                </p>
+            </div>
+        </section>
+
+        <!-- 3. Profil Mempelai (Individu) -->
+        <section class="section profile-section bg-sage-dark text-white">
+            <div class="container">
+                <div class="profiles-wrapper">
+                    <!-- Groom -->
+                    <div class="profile" data-aos="fade-up">
+                        <div class="profile-img-wrap">
+                            <img src="assets/putra.png" alt="Mempelai Pria" class="profile-img-individual groom-img">
+                        </div>
+                        <h2 class="profile-name">Rahmat Eka Putra</h2>
+                        <p class="profile-parents">Putra dari<br>Bapak & Ibu </p>
+                        <a href="https://www.instagram.com/putra_r.p_/" class="ig-link">@putra_r.p_
+</a>
+                    </div>
+
+                    <div class="ampersand" data-aos="fade-up">&</div>
+
+                    <!-- Bride -->
+                    <div class="profile" data-aos="fade-up">
+                        <div class="profile-img-wrap">
+                            <img src="assets/pute.png" alt="Mempelai Wanita" class="profile-img-individual bride-img">
+                        </div>
+                        <h2 class="profile-name">Aspiani Putri</h2>
+                        <p class="profile-parents">Putri dari<br>Bapak Ahmad & Ibu Ratna</p>
+                        <a href="#" class="ig-link">@aspiani_putri</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Detail Acara & 5. Countdown -->
+        <section class="section event-section bg-sage-light">
+            <div class="container">
+                <div class="section-title text-center" data-aos="fade-up">
+                    <h2>Rangkaian Acara</h2>
+                    <div class="divider bg-sage-dark"></div>
+                </div>
+
+                <div class="events-wrapper">
+                    <!-- Akad -->
+                    <div class="event-card" data-aos="fade-up">
+                        <div class="event-icon">💍</div>
+                        <h3 class="event-title">Akad Nikah</h3>
+                        <p class="event-date">Sabtu, 08 Agustus 2026</p>
+                        <p class="event-time">09.00 WIB - Selesai</p>
+                        <p class="event-venue">Masjid Raya Kota</p>
+                    </div>
+
+                    <!-- Resepsi -->
+                    <div class="event-card" data-aos="fade-up">
+                        <div class="event-icon">🥂</div>
+                        <h3 class="event-title">Resepsi</h3>
+                        <p class="event-date">Sabtu, 08 Agustus 2026</p>
+                        <p class="event-time">11.00 WIB - Selesai</p>
+                        <p class="event-venue">Gedung Pertemuan Serbaguna</p>
+                    </div>
+                </div>
+
+                <!-- 5. Countdown -->
+                <div class="countdown-wrapper" data-aos="fade-up">
+                    <h3 class="countdown-title">Menuju Hari Bahagia</h3>
+                    <div id="countdown" class="countdown">
+                        <div class="time-box">
+                            <span id="days">00</span>
+                            <p>Hari</p>
+                        </div>
+                        <div class="time-box">
+                            <span id="hours">00</span>
+                            <p>Jam</p>
+                        </div>
+                        <div class="time-box">
+                            <span id="minutes">00</span>
+                            <p>Menit</p>
+                        </div>
+                        <div class="time-box">
+                            <span id="seconds">00</span>
+                            <p>Detik</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Lokasi Acara -->
+        <section class="section location-section bg-white">
+            <div class="container text-center">
+                <div class="section-title" data-aos="fade-up">
+                    <h2>Lokasi Acara</h2>
+                    <div class="divider bg-sage-dark"></div>
+                </div>
+
+                <div class="map-container" data-aos="fade-up">
+                    <!-- Dummy Map Image -->
+                    <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?w=800&auto=format&fit=crop&q=80"
+                        alt="Map Location" class="map-img">
+                    <div class="location-details">
+                        <p><strong>Gedung Pertemuan Serbaguna</strong></p>
+                        <p>Jl. Jendral Sudirman No. 123, Kota Bahagia</p>
+                        <a href="https://maps.app.goo.gl/dummy" target="_blank" class="btn btn-outline-primary mt-4">
+                            Buka Google Maps
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Galeri Foto -->
+        <section class="section gallery-section bg-sage-light">
+            <div class="container">
+                <div class="section-title text-center" data-aos="fade-up">
+                    <h2>Galeri Kami</h2>
+                    <div class="divider bg-sage-dark"></div>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-aos="fade-up"><img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=600&auto=format&fit=crop&q=80" alt="Gallery 1"></div>
+                    <div class="gallery-item" data-aos="fade-up" data-aos-delay="100"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600&auto=format&fit=crop&q=80" alt="Gallery 2"></div>
+                    <div class="gallery-item" data-aos="fade-up" data-aos-delay="200"><img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=600&auto=format&fit=crop&q=80" alt="Gallery 3"></div>
+                    <div class="gallery-item" data-aos="fade-up"><img src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?w=600&auto=format&fit=crop&q=80" alt="Gallery 4"></div>
+                    <div class="gallery-item" data-aos="fade-up" data-aos-delay="100"><img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=600&auto=format&fit=crop&q=80" alt="Gallery 5"></div>
+                    <div class="gallery-item" data-aos="fade-up" data-aos-delay="200"><img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=600&auto=format&fit=crop&q=80" alt="Gallery 6"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. RSVP & Ucapan -->
+        <section class="section rsvp-section bg-white">
+            <div class="container">
+                <div class="rsvp-wishes-wrapper">
+                    <!-- RSVP -->
+                    <div class="rsvp-box" data-aos="fade-up">
+                        <div class="section-title text-center">
+                            <h2>Konfirmasi Kehadiran</h2>
+                            <div class="divider bg-sage-dark"></div>
+                        </div>
+                        <form id="rsvp-form" class="custom-form">
+                            <div class="form-group">
+                                <label for="rsvp-name">Nama Lengkap</label>
+                                <input type="text" id="rsvp-name" placeholder="Nama Anda" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="rsvp-attendance">Konfirmasi Kehadiran</label>
+                                <select id="rsvp-attendance" required>
+                                    <option value="" disabled selected>Pilih kehadiran</option>
+                                    <option value="Hadir">Ya, Saya akan hadir</option>
+                                    <option value="Tidak Hadir">Maaf, saya tidak bisa hadir</option>
+                                </select>
+                            </div>
+                            <div class="form-group" id="guest-count-group">
+                                <label for="rsvp-count">Jumlah Tamu</label>
+                                <select id="rsvp-count">
+                                    <option value="1">1 Orang</option>
+                                    <option value="2">2 Orang</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-full mt-4">Kirim Konfirmasi</button>
+                        </form>
+                    </div>
+
+                    <!-- Ucapan -->
+                    <div class="wishes-box" data-aos="fade-up">
+                        <div class="section-title text-center">
+                            <h2>Ucapan & Doa</h2>
+                            <div class="divider bg-sage-dark"></div>
+                        </div>
+                        <form id="wishes-form" class="custom-form mb-6">
+                            <div class="form-group">
+                                <label for="wish-name">Nama</label>
+                                <input type="text" id="wish-name" placeholder="Nama Anda" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="wish-message">Ucapan</label>
+                                <textarea id="wish-message" rows="3" placeholder="Tulis ucapan dan doa untuk mempelai" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-outline-primary w-full mt-2">Kirim Ucapan</button>
+                        </form>
+
+                        <div class="wishes-list" id="wishes-list">
+                            <div class="wish-item">
+                                <h4>Sahabat Terbaik</h4>
+                                <p>Selamat menempuh hidup baru Putra dan Aspiani! Bahagia selalu selamanya.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. Amplop Digital -->
+        <section class="section gift-section bg-sage-light">
+            <div class="container text-center">
+                <div class="section-title" data-aos="fade-up">
+                    <h2>Tanda Kasih</h2>
+                    <div class="divider bg-sage-dark"></div>
+                </div>
+                <p class="gift-text mb-6" data-aos="fade-up">
+                    Tanpa mengurangi rasa hormat, bagi keluarga dan sahabat yang ingin memberikan tanda kasih, silakan melalui tautan berikut:
+                </p>
+
+                <div class="bank-cards-wrapper">
+                    <div class="bank-card" data-aos="fade-up">
+                        <h3 class="bank-name">BCA</h3>
+                        <p class="bank-account" id="bca-account">1234567890</p>
+                        <p class="bank-holder">a.n. Rahmat Eka Putra</p>
+                        <button class="btn btn-sm btn-outline-primary copy-btn" data-target="bca-account">Salin Nomor</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. Penutup -->
+        <footer class="section footer-section bg-sage-dark text-white text-center">
+            <div class="container">
+                <p class="footer-text mb-4" data-aos="fade-up">
+                    Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir
+                    untuk memberikan doa restu.
+                </p>
+                <p class="footer-thanks" data-aos="fade-up">Terima Kasih</p>
+                <h2 class="footer-names" data-aos="fade-up">Putra & Aspiani</h2>
+                <div class="footer-brand mt-12">
+                    <p>Powered by <strong>OgiTech</strong></p>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
